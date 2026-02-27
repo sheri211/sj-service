@@ -1,0 +1,9 @@
+/* Minimal styles (migrated) */
+:root{--bg:#07111a;--fg:#e6eef6}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--fg)}
+.container{max-width:1000px;margin:28px auto;padding:0 18px}
+.card{background:rgba(255,255,255,0.03);padding:12px;border-radius:12px}
+.input{width:100%;padding:8px;border-radius:8px;border:none;margin-bottom:8px}
+.btn{display:inline-block;padding:8px 10px;border-radius:8px;border:none;background:#0ea5a1;color:#07111a;cursor:pointer}
+.skip-link{position:absolute;left:-9999px}
+.skip-link:focus{left:8px;top:8px;width:auto;padding:8px;background:#fff;color:#000;border-radius:4px;z-index:9999}
